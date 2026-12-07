@@ -1,0 +1,4 @@
+role: id, code, libelle
+user: id, login, mot_de_passe, #id_role > role > id
+patient: id, nom, prenom, date_naissance, lieu_naissance, #id_sexe > sexe > id, #id_user > user > id
+sexe: id, libelle
